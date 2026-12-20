@@ -1,0 +1,29 @@
+import {CogIcon} from '@sanity/icons/Cog'
+import {defineField, defineType} from 'sanity'
+
+export const siteSettings = defineType({
+  name: 'siteSettings',
+  title: '사이트 설정',
+  type: 'document',
+  icon: CogIcon,
+  fields: [
+    defineField({name: 'name', title: '이름', type: 'string', validation: (rule) => rule.required()}),
+    defineField({name: 'email', title: '이메일', type: 'string', validation: (rule) => rule.required()}),
+    defineField({name: 'instagram', title: 'Instagram', type: 'url'}),
+    defineField({name: 'spotify', title: 'Spotify', type: 'url'}),
+    defineField({name: 'appleMusic', title: 'Apple Music', type: 'url'}),
+    defineField({name: 'youtube', title: 'YouTube', type: 'url'}),
+    defineField({
+      name: 'logoHome',
+      title: '홈 로고 경로',
+      type: 'string',
+      description: '예: /logo.svg',
+    }),
+    defineField({
+      name: 'logoInner',
+      title: '내부 페이지 로고 경로',
+      type: 'string',
+      description: '예: /logo-red.svg',
+    }),
+  ],
+})

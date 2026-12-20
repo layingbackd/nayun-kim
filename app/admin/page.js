@@ -1,17 +1,14 @@
-import BodyClass from "@/components/BodyClass";
-import AdminApp from "@/components/AdminApp";
+import {redirect} from 'next/navigation'
 
 export const metadata = {
-  title: "관리자 — Nayun Kim",
-};
+  title: '관리자 — Nayun Kim',
+}
 
 export default function AdminPage() {
-  return (
-    <>
-      <BodyClass className="admin-body" />
-      <div className="admin-body">
-        <AdminApp />
-      </div>
-    </>
-  );
+  const studioUrl =
+    process.env.NEXT_PUBLIC_SANITY_STUDIO_URL ||
+    (process.env.NODE_ENV === 'production'
+      ? 'https://nayun-kim.sanity.studio'
+      : 'http://localhost:3333')
+  redirect(studioUrl)
 }
