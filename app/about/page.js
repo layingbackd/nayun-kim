@@ -37,7 +37,7 @@ export default async function AboutPage() {
           </section>
 
           <section className="a-section a-section--dark" id="press" aria-label="EPK / Press Kit">
-            <h2 className="a-heading">Discography</h2>
+            <h2 className="a-heading">{about.discographyTitle}</h2>
             <ul className="a-list">
               {about.discography.map((item) => (
                 <li key={item}>
@@ -46,7 +46,7 @@ export default async function AboutPage() {
               ))}
             </ul>
 
-            <p className="a-sub">Interview</p>
+            <p className="a-sub">{about.interviewTitle}</p>
             <ul className="a-list">
               {about.interviews.map((item) => (
                 <li key={item.label}>
@@ -57,7 +57,7 @@ export default async function AboutPage() {
               ))}
             </ul>
 
-            <p className="a-sub">Business</p>
+            <p className="a-sub">{about.businessTitle}</p>
             <ul className="a-list">
               <li>
                 <a href={`mailto:${site.email}`}>{site.email}</a>

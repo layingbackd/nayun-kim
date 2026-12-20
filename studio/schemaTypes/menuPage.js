@@ -15,10 +15,10 @@ export const menuPage = defineType({
         defineArrayMember({
           type: 'object',
           fields: [
-            defineField({name: 'label', title: '이름', type: 'string', validation: (rule) => rule.required()}),
+            defineField({name: 'label', title: '이름', type: 'localeString', validation: (rule) => rule.required()}),
             defineField({name: 'href', title: '링크', type: 'string', validation: (rule) => rule.required()}),
           ],
-          preview: {select: {title: 'label', subtitle: 'href'}},
+          preview: {select: {title: 'label.ko', subtitle: 'href'}},
         }),
       ],
     }),

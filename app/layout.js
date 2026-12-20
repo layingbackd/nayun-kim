@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="ko">
       <head>
         <link rel="stylesheet" href="https://use.typekit.net/gyj4puv.css" />
       </head>

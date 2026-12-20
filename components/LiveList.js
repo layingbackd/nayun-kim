@@ -1,10 +1,22 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { UI } from "@/lib/locale";
 import { youtubeId } from "@/lib/youtube";
+
+function readLang() {
+  if (typeof document === "undefined") return "ko";
+  const match = document.cookie.match(/(?:^|; )lang=([^;]+)/);
+  return match?.[1] === "en" ? "en" : "ko";
+}
 
 export default function LiveList({ items }) {
   const [activeId, setActiveId] = useState("");
+  const [lang, setLang] = useState("ko");
+
+  useEffect(() => {
+    setLang(readLang());
+  }, []);
 
   useEffect(() => {
     const onKey = (event) => {
@@ -49,7 +61,7 @@ export default function LiveList({ items }) {
         }}
       >
         <button className="lightbox__close" type="button" onClick={() => setActiveId("")}>
-          Close
+          {UI[lang]?.menuClose || "Close"}
         </button>
         {activeId ? (
           <iframe

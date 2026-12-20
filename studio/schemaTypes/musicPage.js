@@ -7,8 +7,8 @@ export const musicPage = defineType({
   type: 'document',
   icon: PlayIcon,
   fields: [
-    defineField({name: 'listenLabel', title: '듣기 버튼 문구', type: 'string'}),
-    defineField({name: 'moreLabel', title: '더보기 문구', type: 'string'}),
+    defineField({name: 'listenLabel', title: '듣기 버튼 문구', type: 'localeString'}),
+    defineField({name: 'moreLabel', title: '더보기 문구', type: 'localeString'}),
     defineField({
       name: 'moreUrl',
       title: '더보기 링크',
@@ -29,10 +29,10 @@ export const musicPage = defineType({
               type: 'image',
               options: {hotspot: true},
             }),
-            defineField({name: 'title', title: '제목', type: 'string'}),
+            defineField({name: 'title', title: '제목', type: 'localeString'}),
             defineField({name: 'listenUrl', title: '듣기 링크', type: 'url'}),
           ],
-          preview: {select: {title: 'title', media: 'image'}},
+          preview: {select: {title: 'title.ko', media: 'image'}},
         }),
       ],
     }),

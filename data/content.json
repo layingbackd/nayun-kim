@@ -12,109 +12,101 @@
   "home": {
     "video": "/video/NFE_MV_A_submissions.mp4",
     "poster": "/poster.jpg",
-    "releaseTitle": "Not For Everything",
-    "listenLabel": "Listen Now",
+    "releaseTitle": { "ko": "Not For Everything", "en": "Not For Everything" },
+    "listenLabel": { "ko": "지금 듣기", "en": "Listen Now" },
     "listenUrl": "https://open.spotify.com/",
-    "bio": "Neo-soul vocalist exploring the space between soulful expression, rhythmic melodies and lyrical storytelling."
+    "bio": {
+      "ko": "소울풀한 표현과 리드미컬한 멜로디, 서정적인 이야기 사이를 탐구하는 네오소울 보컬리스트.",
+      "en": "Neo-soul vocalist exploring the space between soulful expression, rhythmic melodies and lyrical storytelling."
+    }
   },
   "about": {
-    "name": "Nayun Kim",
-    "location": "London/Seoul",
-    "role": "Vocal/Singer-songwriter",
+    "name": { "ko": "김나윤", "en": "Nayun Kim" },
+    "location": { "ko": "런던/서울", "en": "London/Seoul" },
+    "role": { "ko": "보컬/싱어송라이터", "en": "Vocal/Singer-songwriter" },
     "photo": "/about-photo.jpg",
-    "bio": "런던을 기반으로 활동하는 싱어송라이터.\nUK Soul, R&B, Neo-soul, Jazz-pop을 넘나들며\n따뜻한 톤과 섬세한 보컬 표현을 선보입니다.\n\n작사·작곡부터 아트워크까지\n창작의 전 과정에 직접 참여하며,\n데뷔 싱글 「NOT FOR EVERYTHING」으로\n자신만의 음악 세계를 펼쳐가고 있습니다.",
+    "bio": {
+      "ko": "런던을 기반으로 활동하는 싱어송라이터.\nUK Soul, R&B, Neo-soul, Jazz-pop을 넘나들며\n따뜻한 톤과 섬세한 보컬 표현을 선보입니다.\n\n작사·작곡부터 아트워크까지\n창작의 전 과정에 직접 참여하며,\n데뷔 싱글 「NOT FOR EVERYTHING」으로\n자신만의 음악 세계를 펼쳐가고 있습니다.",
+      "en": "A London-based singer-songwriter working across UK Soul, R&B, Neo-soul and Jazz-pop, with a warm tone and delicate vocal expression. From songwriting to artwork, she takes part in every stage of the creative process, and is unfolding her own musical world with the debut single “NOT FOR EVERYTHING”."
+    },
+    "discographyTitle": { "ko": "디스코그래피", "en": "Discography" },
+    "interviewTitle": { "ko": "인터뷰", "en": "Interview" },
+    "businessTitle": { "ko": "비즈니스", "en": "Business" },
     "discography": [
-      "2025 — Not For Everything",
-      "2024 — Session Works",
-      "2023 — Live Archive"
+      { "ko": "2025 — Not For Everything", "en": "2025 — Not For Everything" },
+      { "ko": "2024 — Session Works", "en": "2024 — Session Works" },
+      { "ko": "2023 — Live Archive", "en": "2023 — Live Archive" }
     ],
     "interviews": [
-      {
-        "label": "Magazine Feature 01",
-        "url": "#"
-      },
-      {
-        "label": "Press Interview 02",
-        "url": "#"
-      },
-      {
-        "label": "Editorial Talk 03",
-        "url": "#"
-      }
+      { "label": { "ko": "Magazine Feature 01", "en": "Magazine Feature 01" }, "url": "#" },
+      { "label": { "ko": "Press Interview 02", "en": "Press Interview 02" }, "url": "#" },
+      { "label": { "ko": "Editorial Talk 03", "en": "Editorial Talk 03" }, "url": "#" }
     ]
   },
   "music": {
-    "listenLabel": "Listen Now",
-    "moreLabel": "More info",
+    "listenLabel": { "ko": "지금 듣기", "en": "Listen Now" },
+    "moreLabel": { "ko": "더보기", "en": "More info" },
+    "moreUrl": "/music-detail",
     "slides": [
       {
         "image": "/music-1.jpg",
-        "title": "Not For Everything",
+        "title": { "ko": "Not For Everything", "en": "Not For Everything" },
         "listenUrl": "https://open.spotify.com/"
       },
       {
         "image": "/music-2.jpg",
-        "title": "Session Works",
+        "title": { "ko": "Session Works", "en": "Session Works" },
         "listenUrl": "https://open.spotify.com/"
       },
       {
         "image": "/music-3.jpg",
-        "title": "Live Archive",
+        "title": { "ko": "Live Archive", "en": "Live Archive" },
         "listenUrl": "https://open.spotify.com/"
       }
     ]
   },
   "musicDetail": {
-    "title": "Not For Everything",
+    "title": { "ko": "Not For Everything", "en": "Not For Everything" },
     "credits": [
-      {
-        "label": "Artist / Vocal",
-        "value": "김나윤"
-      },
-      {
-        "label": "Lyrics",
-        "value": "김나윤"
-      },
-      {
-        "label": "Composition",
-        "value": "김나윤"
-      },
-      {
-        "label": "Arrangement",
-        "value": "김나윤"
-      },
-      {
-        "label": "Artwork / Photography",
-        "value": "김나윤"
-      }
+      { "label": { "ko": "아티스트 / 보컬", "en": "Artist / Vocal" }, "value": { "ko": "김나윤", "en": "Nayun Kim" } },
+      { "label": { "ko": "작사", "en": "Lyrics" }, "value": { "ko": "김나윤", "en": "Nayun Kim" } },
+      { "label": { "ko": "작곡", "en": "Composition" }, "value": { "ko": "김나윤", "en": "Nayun Kim" } },
+      { "label": { "ko": "편곡", "en": "Arrangement" }, "value": { "ko": "김나윤", "en": "Nayun Kim" } },
+      { "label": { "ko": "아트워크 / 사진", "en": "Artwork / Photography" }, "value": { "ko": "김나윤", "en": "Nayun Kim" } }
     ],
-    "quote": "Love should never be mistaken for unlimited access to another person's emotional world.",
-    "body": "Not for Everything reflects on the delicate boundary between emotional intimacy and emotional dependence, and the quiet exhaustion of becoming someone else's emotional refuge without ever choosing to be. It explores how trust and affection in close relationships can gradually give way to expectation, until being there for someone begins to feel less like a choice and more like an obligation.\n\nI have never found it particularly easy to share my own feelings with others, and perhaps that has shaped the way I think about emotional intimacy. I believe loving someone should make us more mindful of how we treat them, not give us permission to unload every emotion onto them. This applies to all kinds of relationships, not just romantic ones. Whether between partners, friends or family, closeness should never be mistaken for unlimited emotional availability. There is a difference between allowing someone to share their vulnerabilities and making another person responsible for carrying them.\n\nAt its heart, the song challenges the idea that being someone's safe place means having to absorb everything they feel. It is not about withholding affection or rejecting vulnerability, but recognising that we can care deeply for one another while still respecting our individuality. Even the closest relationships need room for both people to have their own emotions, limits and lives. Sometimes, caring for someone also means knowing when to share, when to listen and when to give each other space.\n\nThe line “I'm still here, just not for everything” captures the essence of the song. It is not a withdrawal of love, but a reminder that caring for someone should not come at the expense of losing yourself. Ultimately, Not for Everything is about learning that you can love someone wholeheartedly without becoming responsible for their entire emotional world."
+    "quote": {
+      "ko": "사랑은 다른 사람의 감정 세계에 제한 없이 기대도 된다는 뜻으로 오해되어서는 안 됩니다.",
+      "en": "Love should never be mistaken for unlimited access to another person's emotional world."
+    },
+    "body": {
+      "ko": "Not for Everything은 정서적 친밀함과 정서적 의존 사이의 섬세한 경계, 그리고 스스로 선택하지 않은 채 다른 사람의 감정 피난처가 되어 가는 조용한 피로를 이야기합니다.\n\n결국 이 곡은 누군가를 온전히 사랑하면서도 그 사람의 감정 세계 전부까지 책임지지 않아도 된다는 것을 배워 가는 이야기입니다.",
+      "en": "Not for Everything reflects on the delicate boundary between emotional intimacy and emotional dependence, and the quiet exhaustion of becoming someone else's emotional refuge without ever choosing to be.\n\nUltimately, Not for Everything is about learning that you can love someone wholeheartedly without becoming responsible for their entire emotional world."
+    }
   },
   "live": {
-    "title": "LIVE",
-    "meta": "3:00 | 12 Jan 27 | London, UK",
+    "title": { "ko": "LIVE", "en": "LIVE" },
+    "meta": { "ko": "3:00 | 2027.01.12 | 런던", "en": "3:00 | 12 Jan 27 | London, UK" },
     "items": [
       {
         "image": "/live-1.jpg",
-        "title": "Not For Everything",
+        "title": { "ko": "Not For Everything", "en": "Not For Everything" },
         "youtube": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
       },
       {
         "image": "/live-2.jpg",
-        "title": "Alex Warren, ROSÉ - On My Mind (cover)",
+        "title": { "ko": "Alex Warren, ROSÉ - On My Mind (cover)", "en": "Alex Warren, ROSÉ - On My Mind (cover)" },
         "youtube": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
       },
       {
         "image": "/music-2.jpg",
-        "title": "Live Session",
+        "title": { "ko": "Live Session", "en": "Live Session" },
         "youtube": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
       }
     ]
   },
   "contact": {
-    "emailLabel": "Email",
-    "snsLabel": "SNS",
-    "snsText": "Instagram"
+    "emailLabel": { "ko": "이메일", "en": "Email" },
+    "snsLabel": { "ko": "SNS", "en": "SNS" },
+    "snsText": { "ko": "인스타그램", "en": "Instagram" }
   }
 }

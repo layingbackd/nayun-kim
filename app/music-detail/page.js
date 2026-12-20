@@ -1,4 +1,5 @@
 import BodyClass from "@/components/BodyClass";
+import LanguageSwitch from "@/components/LanguageSwitch";
 import { getContent } from "@/lib/content";
 
 export const dynamic = "force-dynamic";
@@ -18,6 +19,7 @@ export default async function MusicDetailPage() {
     <>
       <BodyClass className="theme-moreinfo" />
       <div className="site site--moreinfo theme-moreinfo" id="site">
+        <LanguageSwitch />
         <a className="moreinfo-close" href="/music" aria-label="Close">
           ×
         </a>

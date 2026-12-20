@@ -7,8 +7,8 @@ export const livePage = defineType({
   type: 'document',
   icon: ControlsIcon,
   fields: [
-    defineField({name: 'title', title: '제목', type: 'string'}),
-    defineField({name: 'meta', title: '일시 / 장소', type: 'string'}),
+    defineField({name: 'title', title: '제목', type: 'localeString'}),
+    defineField({name: 'meta', title: '일시 / 장소', type: 'localeString'}),
     defineField({
       name: 'ring1',
       title: '장식 이미지 1',
@@ -41,14 +41,14 @@ export const livePage = defineType({
               type: 'image',
               options: {hotspot: true},
             }),
-            defineField({name: 'title', title: '제목', type: 'string'}),
+            defineField({name: 'title', title: '제목', type: 'localeString'}),
             defineField({
               name: 'youtube',
               title: 'YouTube 주소',
               type: 'url',
             }),
           ],
-          preview: {select: {title: 'title', media: 'image'}},
+          preview: {select: {title: 'title.ko', media: 'image'}},
         }),
       ],
     }),

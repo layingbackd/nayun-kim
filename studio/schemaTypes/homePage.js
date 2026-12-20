@@ -26,9 +26,9 @@ export const homePage = defineType({
       type: 'image',
       options: {hotspot: true},
     }),
-    defineField({name: 'releaseTitle', title: '릴리스 제목', type: 'string'}),
-    defineField({name: 'listenLabel', title: '듣기 버튼 문구', type: 'string'}),
+    defineField({name: 'releaseTitle', title: '릴리스 제목', type: 'localeString'}),
+    defineField({name: 'listenLabel', title: '듣기 버튼 문구', type: 'localeString'}),
     defineField({name: 'listenUrl', title: '듣기 링크', type: 'url'}),
-    defineField({name: 'bio', title: '소개', type: 'text', rows: 4}),
+    defineField({name: 'bio', title: '소개', type: 'localeText'}),
   ],
 })

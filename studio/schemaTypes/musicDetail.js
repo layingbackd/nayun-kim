@@ -7,7 +7,7 @@ export const musicDetail = defineType({
   type: 'document',
   icon: DocumentIcon,
   fields: [
-    defineField({name: 'title', title: '제목', type: 'string'}),
+    defineField({name: 'title', title: '제목', type: 'localeString'}),
     defineField({
       name: 'credits',
       title: '크레딧',
@@ -16,14 +16,14 @@ export const musicDetail = defineType({
         defineArrayMember({
           type: 'object',
           fields: [
-            defineField({name: 'label', title: '항목', type: 'string'}),
-            defineField({name: 'value', title: '내용', type: 'string'}),
+            defineField({name: 'label', title: '항목', type: 'localeString'}),
+            defineField({name: 'value', title: '내용', type: 'localeString'}),
           ],
-          preview: {select: {title: 'label', subtitle: 'value'}},
+          preview: {select: {title: 'label.ko', subtitle: 'value.ko'}},
         }),
       ],
     }),
-    defineField({name: 'quote', title: '인용', type: 'text', rows: 3}),
-    defineField({name: 'body', title: '본문', type: 'text', rows: 16}),
+    defineField({name: 'quote', title: '인용', type: 'localeText'}),
+    defineField({name: 'body', title: '본문', type: 'localeText'}),
   ],
 })

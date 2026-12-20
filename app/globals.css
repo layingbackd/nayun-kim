@@ -176,6 +176,44 @@ ul {
   grid-template-columns: 1fr auto;
 }
 
+.lang-switch {
+  pointer-events: auto;
+  grid-column: 1;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: inherit;
+}
+
+.lang-switch button {
+  opacity: 0.45;
+  letter-spacing: 0.08em;
+}
+
+.lang-switch button.is-active,
+.lang-switch button:hover {
+  opacity: 1;
+}
+
+.header--home .lang-switch,
+.theme-moreinfo .lang-switch {
+  color: var(--color-snow);
+}
+
+.theme-a .lang-switch {
+  color: var(--a-red);
+}
+
+.theme-moreinfo .lang-switch {
+  position: fixed;
+  top: 1.15rem;
+  left: 1.25rem;
+  z-index: 40;
+}
+
 .logo,
 .menu-toggle {
   pointer-events: auto;
@@ -212,6 +250,7 @@ ul {
 
 .header--home .menu-toggle {
   grid-column: 2;
+  justify-self: end;
 }
 
 .menu-toggle:hover {
@@ -1144,14 +1183,42 @@ body:has(.theme-moreinfo) {
     padding-right: 2rem;
   }
 
+  .about-page,
+  .music-page,
+  .live-page {
+    width: min(100%, 28rem);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .a-portrait {
+    max-width: 22rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
   .a-bio {
     max-width: 28rem;
     font-size: 0.9rem;
   }
 
+  .a-section--dark .a-heading,
+  .a-section--dark .a-list,
+  .a-section--dark .a-sub {
+    max-width: 28rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
   .live-hero {
     width: 11rem;
     height: 4.25rem;
+  }
+
+  .live-card__title,
+  .music-carousel__title,
+  .live-hero__meta {
+    font-size: 0.82rem;
   }
 }
 
