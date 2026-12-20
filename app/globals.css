@@ -572,8 +572,6 @@ body:has(.theme-a) {
   object-fit: contain;
   object-position: center;
   border: 0;
-  border-top: 6px solid var(--a-red);
-  border-bottom: 6px solid var(--a-red);
 }
 
 .a-bio {
@@ -1035,8 +1033,6 @@ body:has(.theme-moreinfo) {
   object-position: center;
   background: rgba(43, 28, 22, 0.08);
   border: 0;
-  border-top: 3px solid var(--a-red);
-  border-bottom: 3px solid var(--a-red);
   margin-bottom: 0.55rem;
 }
 

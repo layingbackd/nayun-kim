@@ -8,7 +8,8 @@ export default function HomeVideo({ video, poster }) {
 
   useEffect(() => {
     const el = ref.current;
-    if (!el) return undefined;
+    if (!el || !video) return undefined;
+    setReady(false);
     const markReady = () => setReady(true);
     el.addEventListener("loadeddata", markReady);
     el.addEventListener("canplay", markReady);
@@ -20,17 +21,18 @@ export default function HomeVideo({ video, poster }) {
     };
   }, [video]);
 
+  if (!video) return null;
+
   return (
     <video
       ref={ref}
       className={`bg__video${ready ? " is-ready" : ""}`}
+      src={video}
       autoPlay
       muted
       loop
       playsInline
       poster={poster}
-    >
-      <source src={video} type="video/mp4" />
-    </video>
+    />
   );
 }

@@ -8,10 +8,17 @@ export const homePage = defineType({
   icon: HomeIcon,
   fields: [
     defineField({
+      name: 'videoFile',
+      title: '배경 영상',
+      type: 'file',
+      options: {accept: 'video/mp4,video/webm,video/quicktime'},
+      description: '메인 뒤에 재생할 영상을 올립니다. MP4를 권장합니다.',
+    }),
+    defineField({
       name: 'video',
       title: '배경 영상 주소',
       type: 'string',
-      description: '파일 경로 또는 YouTube 주소. 예: /video/NFE_MV_A_submissions.mp4',
+      description: '파일을 올리지 않았을 때 사용합니다. 예: /video/NFE_MV_A_submissions.mp4',
     }),
     defineField({
       name: 'poster',
