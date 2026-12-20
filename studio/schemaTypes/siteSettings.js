@@ -14,16 +14,28 @@ export const siteSettings = defineType({
     defineField({name: 'appleMusic', title: 'Apple Music', type: 'url'}),
     defineField({name: 'youtube', title: 'YouTube', type: 'url'}),
     defineField({
+      name: 'logoHomeFile',
+      title: '홈 로고',
+      type: 'file',
+      options: {accept: 'image/svg+xml,image/png,image/jpeg,image/webp'},
+    }),
+    defineField({
+      name: 'logoInnerFile',
+      title: '내부 페이지 로고',
+      type: 'file',
+      options: {accept: 'image/svg+xml,image/png,image/jpeg,image/webp'},
+    }),
+    defineField({
       name: 'logoHome',
       title: '홈 로고 경로',
       type: 'string',
-      description: '예: /logo.svg',
+      description: '파일을 올리지 않았을 때 사용합니다. 예: /logo.svg',
     }),
     defineField({
       name: 'logoInner',
       title: '내부 페이지 로고 경로',
       type: 'string',
-      description: '예: /logo-red.svg',
+      description: '파일을 올리지 않았을 때 사용합니다. 예: /logo-red.svg',
     }),
   ],
 })

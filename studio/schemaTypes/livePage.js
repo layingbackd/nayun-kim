@@ -10,6 +10,24 @@ export const livePage = defineType({
     defineField({name: 'title', title: '제목', type: 'string'}),
     defineField({name: 'meta', title: '일시 / 장소', type: 'string'}),
     defineField({
+      name: 'ring1',
+      title: '장식 이미지 1',
+      type: 'file',
+      options: {accept: 'image/svg+xml,image/png,image/jpeg,image/webp'},
+    }),
+    defineField({
+      name: 'ring2',
+      title: '장식 이미지 2',
+      type: 'file',
+      options: {accept: 'image/svg+xml,image/png,image/jpeg,image/webp'},
+    }),
+    defineField({
+      name: 'ring3',
+      title: '장식 이미지 3',
+      type: 'file',
+      options: {accept: 'image/svg+xml,image/png,image/jpeg,image/webp'},
+    }),
+    defineField({
       name: 'items',
       title: '공연 영상',
       type: 'array',

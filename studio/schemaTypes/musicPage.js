@@ -10,6 +10,12 @@ export const musicPage = defineType({
     defineField({name: 'listenLabel', title: '듣기 버튼 문구', type: 'string'}),
     defineField({name: 'moreLabel', title: '더보기 문구', type: 'string'}),
     defineField({
+      name: 'moreUrl',
+      title: '더보기 링크',
+      type: 'string',
+      description: '예: /music-detail',
+    }),
+    defineField({
       name: 'slides',
       title: '슬라이드',
       type: 'array',

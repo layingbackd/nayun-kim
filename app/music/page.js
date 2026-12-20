@@ -10,17 +10,17 @@ export const metadata = {
 };
 
 export default async function MusicPage() {
-  const { site, music } = await getContent();
+  const { site, music, menu } = await getContent();
 
   return (
     <>
       <BodyClass className="theme-a" />
       <div className="site theme-a" id="site">
-        <SiteMenu logo={site.logoInner} />
+        <SiteMenu logo={site.logoInner} links={menu} />
         <main className="a-main">
           <section className="a-section music-page" aria-label="Music archive">
             <MusicCarousel slides={music.slides} listenLabel={music.listenLabel} />
-            <a className="music-more" href="/music-detail">
+            <a className="music-more" href={music.moreUrl || "/music-detail"}>
               {music.moreLabel}
             </a>
           </section>

@@ -12,7 +12,7 @@ import { getContent } from "@/lib/content";
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
-  const { site, home } = await getContent();
+  const { site, home, menu } = await getContent();
 
   return (
     <>
@@ -68,7 +68,7 @@ export default async function HomePage() {
           </main>
         </div>
 
-        <SiteMenu home />
+        <SiteMenu home links={menu} />
       </div>
     </>
   );

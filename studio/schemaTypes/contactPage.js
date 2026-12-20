@@ -8,7 +8,9 @@ export const contactPage = defineType({
   icon: EnvelopeIcon,
   fields: [
     defineField({name: 'emailLabel', title: '이메일 라벨', type: 'string'}),
+    defineField({name: 'email', title: '이메일', type: 'string'}),
     defineField({name: 'snsLabel', title: 'SNS 라벨', type: 'string'}),
     defineField({name: 'snsText', title: 'SNS 문구', type: 'string'}),
+    defineField({name: 'snsUrl', title: 'SNS 링크', type: 'url'}),
   ],
 })

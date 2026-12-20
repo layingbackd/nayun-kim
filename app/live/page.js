@@ -10,19 +10,19 @@ export const metadata = {
 };
 
 export default async function LivePage() {
-  const { site, live } = await getContent();
+  const { site, live, menu } = await getContent();
 
   return (
     <>
       <BodyClass className="theme-a" />
       <div className="site theme-a" id="site">
-        <SiteMenu logo={site.logoInner} />
+        <SiteMenu logo={site.logoInner} links={menu} />
         <main className="a-main">
           <section className="a-section live-page" aria-label="Live and performance">
             <div className="live-hero" aria-hidden="true">
-              <img className="live-hero__ring live-hero__ring--1" src="/ring.svg" alt="" width="23" height="34" />
-              <img className="live-hero__ring live-hero__ring--2" src="/ring1.svg" alt="" width="33" height="36" />
-              <img className="live-hero__ring live-hero__ring--3" src="/ring3.svg" alt="" width="23" height="34" />
+              <img className="live-hero__ring live-hero__ring--1" src={live.ring1 || "/ring.svg"} alt="" width="23" height="34" />
+              <img className="live-hero__ring live-hero__ring--2" src={live.ring2 || "/ring1.svg"} alt="" width="33" height="36" />
+              <img className="live-hero__ring live-hero__ring--3" src={live.ring3 || "/ring3.svg"} alt="" width="23" height="34" />
               <p className="live-hero__title">{live.title}</p>
             </div>
             <p className="live-hero__meta">{live.meta}</p>

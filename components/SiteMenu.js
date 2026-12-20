@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const LINKS = [
+const DEFAULT_LINKS = [
   { href: "/about", label: "About" },
   { href: "/music", label: "Music" },
   { href: "/live", label: "Live & Performance" },
@@ -10,7 +10,8 @@ const LINKS = [
   { href: "/contact", label: "Contact" },
 ];
 
-export default function SiteMenu({ home = false, logo = "/logo-red.svg" }) {
+export default function SiteMenu({ home = false, logo = "/logo-red.svg", links = DEFAULT_LINKS }) {
+  const menuLinks = links?.length ? links : DEFAULT_LINKS;
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -54,8 +55,8 @@ export default function SiteMenu({ home = false, logo = "/logo-red.svg" }) {
         aria-label="Site menu"
       >
         <ul className="menu__list">
-          {LINKS.map((link) => (
-            <li key={link.href}>
+          {menuLinks.map((link) => (
+            <li key={`${link.href}-${link.label}`}>
               <a href={link.href} onClick={() => setOpen(false)}>
                 {link.label}
               </a>

@@ -10,13 +10,13 @@ export const metadata = {
 };
 
 export default async function AboutPage() {
-  const { site, about } = await getContent();
+  const { site, about, menu } = await getContent();
 
   return (
     <>
       <BodyClass className="theme-a" />
       <div className="site theme-a" id="site">
-        <SiteMenu logo={site.logoInner} />
+        <SiteMenu logo={site.logoInner} links={menu} />
         <main className="a-main">
           <section className="a-section about-page" aria-label="About">
             <div className="about-id">
