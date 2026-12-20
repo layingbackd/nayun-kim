@@ -1,0 +1,10 @@
+node_modules
+.next
+dist
+.DS_Store
+*.local
+.env*
+.vercel
+data/admin-config.json
+/IMAGE 2.png
+/LOGO.svg
