@@ -11,21 +11,12 @@ npm run dev
 
 브라우저에서 `http://localhost:3000` 을 엽니다.
 
-Sanity Studio는 별도로 실행합니다.
-
-```bash
-cd studio
-npm install
-npm run dev
-```
-
-Studio 주소는 `http://localhost:3333` 입니다.
-
 ## 관리자
 
-`http://localhost:3000/admin` 은 Sanity Studio로 이동합니다.
+관리자 페이지는 사이트와 같은 주소의 `/admin` 입니다.
 
-배포된 Studio: https://nayun-kim.sanity.studio
+- 로컬: `http://localhost:3000/admin`
+- 배포: `https://nayun-kim-sable.vercel.app/admin`
 
 ## 페이지
 
@@ -37,4 +28,4 @@ Studio 주소는 `http://localhost:3333` 입니다.
 | `/live` | Live & Performance |
 | `/about#press` | EPK / Press Kit |
 | `/contact` | Contact |
-| `/admin` | Sanity Studio |
+| `/admin` | 관리자 |

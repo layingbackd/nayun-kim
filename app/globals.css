@@ -1160,3 +1160,15 @@ body:has(.theme-moreinfo) {
     height: 4.25rem;
   }
 }
+
+html:has(.admin-studio),
+body:has(.admin-studio) {
+  background: #fff;
+  color: #101112;
+  font-family: inherit;
+  letter-spacing: normal;
+}
+
+.admin-studio {
+  min-height: 100svh;
+}
