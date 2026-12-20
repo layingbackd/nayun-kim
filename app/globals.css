@@ -107,15 +107,13 @@ ul {
 .bg__video {
   display: none;
   z-index: 1;
-  inset: auto;
-  top: 50%;
-  left: 0;
+  inset: 0;
   width: 100%;
-  height: auto;
-  max-width: 100%;
-  object-fit: contain;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
   object-position: center;
-  transform: translateY(-50%);
+  transform: none;
 }
 
 .bg__video.is-ready {
